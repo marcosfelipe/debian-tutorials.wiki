@@ -6,10 +6,10 @@ deb http://security.debian.org/ jessie/updates main contrib non-free
 deb-src http://security.debian.org/ jessie/updates main contrib non-free
 deb http://http.us.debian.org/debian jessie main contrib non-free
 
-#Oracle VM VirtualBox
+# Oracle VM VirtualBox
 deb http://download.virtualbox.org/virtualbox/debian wheezy contrib non-free
 
-#firefox
+# firefox
 deb http://packages.linuxmint.com debian import
 
 # Chrome
