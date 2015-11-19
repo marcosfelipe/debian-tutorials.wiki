@@ -17,3 +17,6 @@
 `#firefox`
 
 `deb http://packages.linuxmint.com debian import`
+
+`# Chrome`
+`deb http://dl.google.com/linux/chrome/deb/ stable main`
