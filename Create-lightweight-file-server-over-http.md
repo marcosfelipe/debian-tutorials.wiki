@@ -14,7 +14,7 @@ To choose another port:
 
 `python -m SimpleHTTPServer 9090 &`
 
-4- than type in your browser:
+4- then type in your browser:
 
 `http://localhost:8000/your-local/your-file`
 
